@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Parkdot — Розумне паркування. Паркуйся без стресу.</title>
+  <meta name="description" content="Parkdot — карта вільних місць у реальному часі, бронювання наперед і безконтактна оплата сесії. Усе в одному застосунку. Без кружляння, без готівки." />
+  <meta name="theme-color" content="#0A0F1E" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Parkdot — Паркуйся без стресу" />
+  <meta property="og:description" content="Карта вільних місць у реальному часі, бронювання наперед і безконтактна оплата сесії — усе в одному застосунку." />
+  <meta property="og:type" content="website" />
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='26' fill='%230D9E78'/%3E%3Ctext x='28' y='72' font-family='Arial' font-weight='700' font-size='62' fill='white'%3EP%3C/text%3E%3Ccircle cx='70' cy='66' r='9' fill='%233DDBB8'/%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ░░░ NAV ░░░ -->
+  <header class="nav" id="top">
+    <div class="container nav__inner">
+      <a class="brand" href="#top" aria-label="Parkdot">
+        <span class="brand__mark" aria-hidden="true">
+          <span class="brand__p">P</span><span class="brand__dot"></span>
+        </span>
+        <span class="brand__word">Park<span class="accent">dot</span></span>
+      </a>
+
+      <nav class="nav__links" aria-label="Основна навігація">
+        <a href="#how">Як працює</a>
+        <a href="#features">Можливості</a>
+        <a href="#owners">Для власників</a>
+        <a href="#pricing">Ціни</a>
+      </nav>
+
+      <a href="#download" class="btn btn--primary nav__cta">Завантажити</a>
+    </div>
+  </header>
+
+  <!-- ░░░ HERO ░░░ -->
+  <section class="hero">
+    <span class="hero__grid" aria-hidden="true"></span>
+    <div class="container hero__inner">
+      <div class="hero__copy">
+        <span class="pill">
+          <span class="pill__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          SMART PARKING · ЛЬВІВ
+        </span>
+
+        <h1 class="hero__title">Паркуйся<br /><span class="accent">без стресу.</span></h1>
+
+        <p class="hero__lead">
+          Карта вільних місць у реальному часі, бронювання наперед і безконтактна
+          оплата сесії — усе в одному застосунку. Без кружляння, без готівки.
+        </p>
+
+        <div class="stores" id="download">
+          <a href="#download" class="store" aria-label="Завантажити в App Store">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.36 1.43c.05 1.06-.34 2.09-1.02 2.86-.71.8-1.86 1.41-2.95 1.32-.07-1.03.39-2.1 1.04-2.83.72-.81 1.94-1.4 2.93-1.35zM20.5 17.04c-.55 1.27-.82 1.84-1.53 2.96-.99 1.57-2.39 3.52-4.12 3.53-1.54.02-1.93-1-4.02-.99-2.09.01-2.52 1.01-4.06.99-1.73-.01-3.05-1.78-4.04-3.34C-.07 16.1-.36 11.2 1.41 8.59c1.21-1.84 3.11-2.92 4.91-2.92 1.83 0 2.98 1 4.49 1 1.47 0 2.36-1.01 4.48-1.01 1.6 0 3.3.87 4.51 2.38-3.96 2.17-3.32 7.83.69 9z"/></svg>
+            <span><small>Завантажити в</small><strong>App Store</strong></span>
+          </a>
+          <a href="#download" class="store" aria-label="Завантажити в Google Play">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#3DDBB8" d="M3.6 1.84 13.1 11.3 3.6 20.78c-.36-.2-.6-.58-.6-1.06V2.9c0-.48.24-.86.6-1.06z"/><path fill="#fff" d="m16.4 8.6 2.86 1.63c.96.55.96 1.93 0 2.48L16.4 14.34l-2.5-2.5L16.4 8.6z"/><path fill="#fff" d="M3.6 1.84c.18-.1.4-.16.64-.14.2.01.4.08.6.2l11.56 6.6-2.5 2.5L3.6 1.84z" opacity=".85"/><path fill="#fff" d="M13.9 13.84 16.4 14.34 5.44 20.6c-.2.12-.4.19-.6.2-.24.02-.46-.04-.64-.14l9.7-6.82z" opacity=".7"/></svg>
+            <span><small>Завантажити в</small><strong>Google Play</strong></span>
+          </a>
+        </div>
+
+        <p class="hero__trust">
+          <span class="dotline" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          Понад <strong>25&nbsp;000</strong> водіїв уже паркуються розумно
+        </p>
+      </div>
+
+      <!-- Phone mockup -->
+      <div class="hero__device" aria-hidden="true">
+        <div class="phone">
+          <span class="phone__notch"></span>
+          <div class="phone__screen">
+            <div class="status">
+              <span class="status__time">9:41</span>
+              <span class="status__icons">
+                <i class="sig"></i><i class="wifi"></i><i class="bat"></i>
+              </span>
+            </div>
+
+            <div class="search">
+              <svg viewBox="0 0 24 24"><path fill="currentColor" d="M10 2a8 8 0 1 0 4.9 14.32l5.4 5.4 1.4-1.42-5.4-5.4A8 8 0 0 0 10 2zm0 2a6 6 0 1 1 0 12 6 6 0 0 1 0-12z"/></svg>
+              <span>Пошук місця поряд…</span>
+            </div>
+
+            <div class="map">
+              <span class="street street--h" style="top:34%"></span>
+              <span class="street street--h" style="top:66%"></span>
+              <span class="street street--v" style="left:38%"></span>
+              <span class="street street--v" style="left:72%"></span>
+
+              <span class="marker marker--free" style="top:20%;left:60%">P</span>
+              <span class="marker marker--free" style="top:40%;left:24%">P</span>
+              <span class="marker marker--mint" style="top:55%;left:50%">P</span>
+              <span class="marker marker--busy" style="top:46%;left:78%">P</span>
+              <span class="marker marker--free" style="top:74%;left:30%">P</span>
+            </div>
+
+            <div class="spot-card">
+              <div class="spot-card__head">
+                <strong>Вільне місце</strong>
+                <span class="tag tag--free">Вільно</span>
+              </div>
+              <p class="spot-card__meta">вул. Кам'янська, 44 · 3 хв · 120 м</p>
+              <button class="btn btn--primary btn--block">Перейти&nbsp;·&nbsp;₴40/год</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░░ HOW IT WORKS ░░░ -->
+  <section class="section" id="how">
+    <div class="container">
+      <div class="section__head">
+        <span class="eyebrow">Як працює</span>
+        <h2>Одна карта. Три кроки до місця.</h2>
+        <p class="section__sub">Від «де припаркуватись?» до заїзду на місце — за пів хвилини.</p>
+      </div>
+
+      <div class="steps">
+        <article class="step">
+          <span class="step__num">01</span>
+          <h3>Знайди</h3>
+          <p>Карта вільних місць поряд у реальному часі. Статуси «Вільно / Зайнято / Заброньовано» — одразу видно, куди їхати.</p>
+        </article>
+        <article class="step">
+          <span class="step__num">02</span>
+          <h3>Заброньюй</h3>
+          <p>Резервуєш місце наперед на потрібний час. Воно гарантоване й «тримається» за тобою — без гонитви.</p>
+        </article>
+        <article class="step">
+          <span class="step__num">03</span>
+          <h3>Паркуйся</h3>
+          <p>Старт/стоп сесії в один тап, оплата карткою або Apple&nbsp;/&nbsp;Google&nbsp;Pay. Чек і час — у застосунку.</p>
+        </article>
+      </div>
+
+      <div class="ux-strip">
+        <span class="ux-strip__main"><strong>Ваше місце&nbsp;A-4 заброньоване на 2&nbsp;год.</strong></span>
+        <span class="ux-strip__meta">Вартість: ₴100 · оплата в застосунку · #SESSION-7842</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░░ FEATURES ░░░ -->
+  <section class="section section--alt" id="features">
+    <div class="container">
+      <div class="section__head">
+        <span class="eyebrow">Можливості</span>
+        <h2>Зрозуміло з першого погляду</h2>
+        <p class="section__sub">Усе, що треба, щоб припаркуватись і не нервувати — і інструмент, щоб заробляти на кожному місці.</p>
+      </div>
+
+      <div class="features">
+        <article class="feature">
+          <span class="feature__ic" data-ic="map"></span>
+          <h3>Карта в реальному часі</h3>
+          <p>Статуси місць оновлюються наживо: вільно, зайнято, заброньовано, активна сесія.</p>
+        </article>
+        <article class="feature">
+          <span class="feature__ic" data-ic="pay"></span>
+          <h3>Бронювання + оплата за сесію</h3>
+          <p>Резерв наперед за фікс-ціною, старт/стоп у тап, Apple&nbsp;/&nbsp;Google&nbsp;Pay, чеки в&nbsp;застосунку.</p>
+        </article>
+        <article class="feature">
+          <span class="feature__ic" data-ic="chip"></span>
+          <h3>Parkdot Edge: софт&nbsp;+&nbsp;хардвер</h3>
+          <p>Датчики зайнятості + ANPR-шлагбаум — паркінг без касира, 24/7.</p>
+        </article>
+        <article class="feature">
+          <span class="feature__ic" data-ic="chart"></span>
+          <h3>Кабінет власника</h3>
+          <p>Динамічні ціни, аналітика завантаження, виплати та контроль обладнання.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░░ OWNERS ░░░ -->
+  <section class="section section--dark" id="owners">
+    <span class="hero__grid hero__grid--soft" aria-hidden="true"></span>
+    <div class="container owners">
+      <div class="owners__copy">
+        <span class="eyebrow eyebrow--mint">Для власників</span>
+        <h2>Монетизуй кожне місце — без касира 24/7</h2>
+        <p>Parkdot Edge тримає паркінг цілодобово без персоналу: датчики зайнятості та ANPR-шлагбаум замінюють касу. Ти отримуєш стабільний дохід, прозору аналітику й динамічне ціноутворення.</p>
+        <ul class="ticks">
+          <li>Нуль простою й касира: софт&nbsp;+&nbsp;хардвер вантажать місця 24/7</li>
+          <li>Реал-тайм статуси, бронювання та оплата в одному API</li>
+          <li>Обладнання окуповується за 6–12&nbsp;місяців</li>
+        </ul>
+        <a href="#download" class="btn btn--primary">Стати партнером</a>
+      </div>
+
+      <div class="owners__stats">
+        <div class="stat"><span class="stat__num">17&nbsp;год/рік</span><span class="stat__cap">економить водій на пошуку місця</span></div>
+        <div class="stat"><span class="stat__num">30&nbsp;сек</span><span class="stat__cap">від відкриття карти до місця</span></div>
+        <div class="stat"><span class="stat__num">24/7</span><span class="stat__cap">паркінг без персоналу</span></div>
+        <div class="stat"><span class="stat__num">6.0×</span><span class="stat__cap">LTV перекриває CAC</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░░ PRICING ░░░ -->
+  <section class="section" id="pricing">
+    <div class="container">
+      <div class="section__head">
+        <span class="eyebrow">Ціни</span>
+        <h2>Чесно й прозоро</h2>
+        <p class="section__sub">Для водіїв — безкоштовно. Більше комфорту — у Parkdot+. Для бізнесу — окремий тариф.</p>
+      </div>
+
+      <div class="plans">
+        <article class="plan">
+          <h3 class="plan__name">Водій</h3>
+          <p class="plan__price">Безкоштовно</p>
+          <p class="plan__note">Завантажуй і паркуйся розумно</p>
+          <ul class="ticks">
+            <li>Карта вільних місць у реал-таймі</li>
+            <li>Бронювання та оплата сесії</li>
+            <li>Чеки й історія поїздок</li>
+          </ul>
+          <a href="#download" class="btn btn--ghost btn--block">Завантажити застосунок</a>
+        </article>
+
+        <article class="plan plan--featured">
+          <span class="plan__badge">Популярне</span>
+          <h3 class="plan__name">Parkdot+</h3>
+          <p class="plan__price">₴99<span>/міс</span></p>
+          <p class="plan__note">Premium для водіїв</p>
+          <ul class="ticks">
+            <li>Пріоритетне бронювання</li>
+            <li>Без сервісних зборів</li>
+            <li>Гарантоване місце в зонах попиту</li>
+          </ul>
+          <a href="#download" class="btn btn--primary btn--block">Спробувати Parkdot+</a>
+        </article>
+
+        <article class="plan">
+          <h3 class="plan__name">Власник&nbsp;/&nbsp;B2B</h3>
+          <p class="plan__price">₴990<span>/міс</span></p>
+          <p class="plan__note">+ Parkdot Edge (хардвер)</p>
+          <ul class="ticks">
+            <li>Кабінет, аналітика, динамічні ціни</li>
+            <li>ANPR-шлагбаум, датчики зайнятості</li>
+            <li>Виплати та контроль обладнання</li>
+          </ul>
+          <a href="#owners" class="btn btn--ghost btn--block">Поговорити з нами</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░░ CTA BAND ░░░ -->
+  <section class="cta">
+    <div class="container cta__inner">
+      <div>
+        <h2>Завантажуй Parkdot вже сьогодні</h2>
+        <p>Твій час важливий — паркуйся розумно.</p>
+      </div>
+      <div class="stores">
+        <a href="#download" class="store" aria-label="Завантажити в App Store">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.36 1.43c.05 1.06-.34 2.09-1.02 2.86-.71.8-1.86 1.41-2.95 1.32-.07-1.03.39-2.1 1.04-2.83.72-.81 1.94-1.4 2.93-1.35zM20.5 17.04c-.55 1.27-.82 1.84-1.53 2.96-.99 1.57-2.39 3.52-4.12 3.53-1.54.02-1.93-1-4.02-.99-2.09.01-2.52 1.01-4.06.99-1.73-.01-3.05-1.78-4.04-3.34C-.07 16.1-.36 11.2 1.41 8.59c1.21-1.84 3.11-2.92 4.91-2.92 1.83 0 2.98 1 4.49 1 1.47 0 2.36-1.01 4.48-1.01 1.6 0 3.3.87 4.51 2.38-3.96 2.17-3.32 7.83.69 9z"/></svg>
+          <span><small>Завантажити в</small><strong>App Store</strong></span>
+        </a>
+        <a href="#download" class="store" aria-label="Завантажити в Google Play">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#3DDBB8" d="M3.6 1.84 13.1 11.3 3.6 20.78c-.36-.2-.6-.58-.6-1.06V2.9c0-.48.24-.86.6-1.06z"/><path fill="#fff" d="m16.4 8.6 2.86 1.63c.96.55.96 1.93 0 2.48L16.4 14.34l-2.5-2.5L16.4 8.6z"/><path fill="#fff" d="M3.6 1.84c.18-.1.4-.16.64-.14.2.01.4.08.6.2l11.56 6.6-2.5 2.5L3.6 1.84z" opacity=".85"/><path fill="#fff" d="M13.9 13.84 16.4 14.34 5.44 20.6c-.2.12-.4.19-.6.2-.24.02-.46-.04-.64-.14l9.7-6.82z" opacity=".7"/></svg>
+          <span><small>Завантажити в</small><strong>Google Play</strong></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░░ FOOTER ░░░ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a class="brand" href="#top" aria-label="Parkdot">
+          <span class="brand__mark" aria-hidden="true"><span class="brand__p">P</span><span class="brand__dot"></span></span>
+          <span class="brand__word">Park<span class="accent">dot</span></span>
+        </a>
+        <p class="footer__tagline">Знайди. Заброньюй. Паркуйся.</p>
+        <p class="footer__note">Паркування без стресу — і паркінг без касира.</p>
+      </div>
+
+      <nav class="footer__col" aria-label="Продукт">
+        <h4>Продукт</h4>
+        <a href="#how">Як працює</a>
+        <a href="#features">Можливості</a>
+        <a href="#pricing">Ціни</a>
+      </nav>
+
+      <nav class="footer__col" aria-label="Компанія">
+        <h4>Компанія</h4>
+        <a href="#owners">Для власників</a>
+        <a href="#download">Завантажити</a>
+        <a href="mailto:hello@parkdot.app">Контакти</a>
+      </nav>
+
+      <div class="footer__col">
+        <h4>Звʼязок</h4>
+        <a href="mailto:hello@parkdot.app" class="mono">hello@parkdot.app</a>
+        <span class="mono muted">parkdot.app</span>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span>© 2026 Parkdot · Розумне паркування для міста</span>
+      <span class="mono muted">Product Case Study · 2026</span>
+    </div>
+  </footer>
+
+</body>
+</html>
